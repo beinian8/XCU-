@@ -1,0 +1,9 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" fill="#EDF6FF"/>
+  <path d="M270 780C300 650 370 590 470 590C560 590 620 650 650 780V980H270V780Z" fill="#9CC2E9"/>
+  <path d="M350 220C350 150 420 120 475 145C540 174 560 250 540 310C530 343 518 365 500 390C488 408 478 433 478 455V550H378V440C378 405 364 366 350 337C330 295 330 257 350 220Z" fill="#F4CEB0"/>
+  <circle cx="510" cy="300" r="14" fill="#E0AD90"/>
+  <ellipse cx="460" cy="280" rx="14" ry="10" fill="#2E3850"/>
+  <path d="M495 315C525 330 530 360 520 385" stroke="#D08A7A" stroke-width="7" stroke-linecap="round"/>
+  <text x="400" y="940" fill="#4C6A93" font-size="30" text-anchor="middle">示例侧视图</text>
+</svg>

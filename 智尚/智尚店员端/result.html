@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>智尚 · 假发试戴工作台 | 效果预览</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="flow-page">
+  <div class="shell">
+    <header class="flow-header">
+      <a class="flow-back" href="./choose.html" aria-label="返回">‹</a>
+      <div class="flow-title">
+        <strong>效果预览</strong>
+        <span>步骤 3 / 3</span>
+      </div>
+      <button class="flow-action" id="saveLookBtn" type="button">保存</button>
+    </header>
+
+    <main class="workspace result-app">
+      <section class="panel compact-panel flow-rail">
+        <div class="flow-steps">
+          <span class="flow-step done">1 上传</span>
+          <span class="flow-step done">2 发型</span>
+          <span class="flow-step active">3 预览</span>
+        </div>
+        <p class="flow-hint">调整发色与 AI 增强，保存满意方案供后续复用。</p>
+      </section>
+
+      <section class="panel compact-panel">
+        <div class="panel-actions compact-top">
+          <button class="btn subtle mini-btn" id="toggleWigBtn" type="button">显隐</button>
+          <button class="btn subtle mini-btn" id="downloadBtn" type="button">导出</button>
+        </div>
+
+        <div class="compare-stage" id="compareStage">
+          <img id="compareBefore" alt="原始前视图">
+          <div class="after-clip" id="afterClip">
+            <img id="compareAfterBase" alt="试戴底图">
+            <img id="wigOverlay" alt="假发叠加">
+          </div>
+          <div class="divider" id="compareDivider">
+            <span>对比</span>
+          </div>
+        </div>
+
+        <div class="divider-control">
+          <label for="dividerRange">前后比例</label>
+          <input id="dividerRange" type="range" min="5" max="95" value="50">
+        </div>
+      </section>
+
+      <section class="panel compact-panel">
+        <div class="enhance-stack">
+          <div>
+            <p class="field-title">发色选择</p>
+            <div class="color-swatch-grid" id="colorSwatchGrid">
+              <button type="button" class="color-swatch active" data-preset="natural-black" data-color="#1b1b1f">
+                <span class="swatch-dot" style="background:#1b1b1f;"></span><span>自然黑</span>
+              </button>
+              <button type="button" class="color-swatch" data-preset="chocolate" data-color="#5b3a2b">
+                <span class="swatch-dot" style="background:#5b3a2b;"></span><span>巧克力</span>
+              </button>
+              <button type="button" class="color-swatch" data-preset="ash-brown" data-color="#6b5a4e">
+                <span class="swatch-dot" style="background:#6b5a4e;"></span><span>亚麻棕</span>
+              </button>
+              <button type="button" class="color-swatch" data-preset="wine-red" data-color="#5a232e">
+                <span class="swatch-dot" style="background:#5a232e;"></span><span>酒红</span>
+              </button>
+            </div>
+            <label class="color-picker-row">
+              自定义发色
+              <input id="customColorInput" type="color" value="#2a1f1a">
+            </label>
+          </div>
+
+          <div>
+            <p class="field-title">AI 视觉增强</p>
+            <div class="ai-preset-grid" id="aiPresetGrid">
+              <button type="button" class="ai-preset active" data-ai="smart">智能增强</button>
+              <button type="button" class="ai-preset" data-ai="portrait">人像优化</button>
+              <button type="button" class="ai-preset" data-ai="studio">影棚质感</button>
+              <button type="button" class="ai-preset" data-ai="off">关闭增强</button>
+            </div>
+            <label class="ai-strength-row">
+              增强强度 <strong id="aiStrengthValue">60%</strong>
+              <input id="aiStrength" type="range" min="0" max="100" value="60">
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel compact-panel">
+        <details class="quality-fold" open>
+          <summary>
+            <span>匹配度</span>
+            <strong><span id="matchScore">0</span>/100</strong>
+          </summary>
+          <div class="upload-progress compact">
+            <div class="upload-progress-fill" id="matchScoreFill"></div>
+          </div>
+          <p class="score-label" id="matchLabel">待评估</p>
+        </details>
+      </section>
+
+      <section class="panel compact-panel">
+        <details class="quality-fold">
+          <summary>
+            <span>发型信息</span>
+            <strong>展开</strong>
+          </summary>
+          <div id="styleInfo" class="style-info"></div>
+        </details>
+      </section>
+
+      <section class="panel compact-panel">
+        <details class="quality-fold">
+          <summary>
+            <span>方案库</span>
+            <strong>展开</strong>
+          </summary>
+          <div id="savedLooks" class="saved-looks empty">暂无保存方案</div>
+        </details>
+      </section>
+
+    </main>
+
+    <footer class="flow-footer">
+      <button class="btn subtle" id="resetConfigBtn" type="button">重置</button>
+      <button class="btn subtle" id="toChooseBtn" type="button">上一步</button>
+      <button class="btn subtle" id="restartBtn" type="button">重传</button>
+    </footer>
+  </div>
+
+  <script type="module" src="./js/result.js"></script>
+</body>
+</html>

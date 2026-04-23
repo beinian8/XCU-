@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>智尚试戴 | 工作室</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="home-page">
+  <div class="shell">
+    <header class="home-topbar">
+      <button class="icon-btn" type="button" aria-label="菜单">☰</button>
+      <h1>智尚</h1>
+      <button class="icon-btn" type="button" aria-label="账号">◉</button>
+    </header>
+
+    <main class="workspace home-app">
+      <section class="panel compact-panel studio-status">
+        <div class="panel-header split">
+          <h2>试戴工作台</h2>
+          <span class="status-pill">实时</span>
+        </div>
+        <div class="status-grid">
+          <article>
+            <strong>3 步</strong>
+            <span>完整流程</span>
+          </article>
+          <article>
+            <strong>≤ 2 min</strong>
+            <span>平均试戴</span>
+          </article>
+          <article>
+            <strong>AI</strong>
+            <span>视觉增强</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="home-hero-card">
+        <h2>发现你的新造型</h2>
+        <p>上传一张清晰自拍，快速体验多款发型试戴效果。</p>
+        <button class="btn hero-upload-btn" id="homeUploadBtn" type="button">上传你的照片</button>
+      </section>
+
+      <section class="panel compact-panel">
+        <div class="panel-header">
+          <h2>完美试戴小贴士</h2>
+        </div>
+        <div class="tips-list">
+          <article class="tip-item">
+            <div class="tip-icon">☀</div>
+            <div>
+              <h3>光线良好</h3>
+              <p>优先在明亮均匀光线下拍摄，避免阴影。</p>
+            </div>
+          </article>
+          <article class="tip-item">
+            <div class="tip-icon">◔</div>
+            <div>
+              <h3>头发后扎</h3>
+              <p>露出额头和鬓角，便于发际线识别。</p>
+            </div>
+          </article>
+          <article class="tip-item">
+            <div class="tip-icon">▣</div>
+            <div>
+              <h3>正对镜头</h3>
+              <p>保持头部端正，便于叠加效果更准确。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel compact-panel discover-panel" id="discover">
+        <div class="panel-header split">
+          <h2>使用模板试戴</h2>
+          <button class="btn subtle mini-btn" id="useSampleDirectBtn" type="button">一键示例</button>
+        </div>
+        <div class="template-grid">
+          <button class="template-tile" type="button" data-style="soft-wave">
+            <img src="./assets/photos/sample-front.svg" alt="模板 1">
+          </button>
+          <button class="template-tile" type="button" data-style="urban-bob">
+            <img src="./assets/photos/sample-side.svg" alt="模板 2">
+          </button>
+          <button class="template-tile" type="button" data-style="retro-curl">
+            <img src="./assets/photos/sample-top.svg" alt="模板 3">
+          </button>
+          <button class="template-tile" type="button" data-style="high-pony">
+            <img src="./assets/photos/sample-front.svg" alt="模板 4">
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <a class="nav-item active" href="./index.html">
+        <span class="nav-icon">◉</span>
+        <span>工作室</span>
+      </a>
+      <a class="nav-item" href="./index.html#discover">
+        <span class="nav-icon">✦</span>
+        <span>发现</span>
+      </a>
+      <a class="nav-item" href="./profile.html">
+        <span class="nav-icon">◎</span>
+        <span>收藏</span>
+      </a>
+    </nav>
+  </div>
+
+  <script type="module" src="./js/home.js"></script>
+</body>
+</html>

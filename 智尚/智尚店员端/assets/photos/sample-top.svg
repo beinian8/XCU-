@@ -1,0 +1,7 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" fill="#EEF7FA"/>
+  <ellipse cx="400" cy="420" rx="230" ry="170" fill="#F5D1B4"/>
+  <ellipse cx="400" cy="420" rx="180" ry="130" fill="#E8BA9E"/>
+  <ellipse cx="400" cy="700" rx="250" ry="170" fill="#A7C7D6"/>
+  <text x="400" y="940" fill="#4C6A93" font-size="30" text-anchor="middle">示例顶部图</text>
+</svg>

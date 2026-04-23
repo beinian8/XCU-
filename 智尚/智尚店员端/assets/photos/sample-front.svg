@@ -1,0 +1,12 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" fill="#E8F1FF"/>
+  <circle cx="400" cy="320" r="160" fill="#F5D1B4"/>
+  <path d="M210 760C240 640 320 580 400 580C480 580 560 640 590 760V980H210V760Z" fill="#96B5D7"/>
+  <rect x="330" y="470" width="140" height="130" rx="60" fill="#F5D1B4"/>
+  <ellipse cx="344" cy="320" rx="18" ry="24" fill="#EABEA2"/>
+  <ellipse cx="456" cy="320" rx="18" ry="24" fill="#EABEA2"/>
+  <ellipse cx="340" cy="300" rx="14" ry="10" fill="#2F3950"/>
+  <ellipse cx="460" cy="300" rx="14" ry="10" fill="#2F3950"/>
+  <path d="M350 390C370 405 430 405 450 390" stroke="#D18D7D" stroke-width="8" stroke-linecap="round"/>
+  <text x="400" y="940" fill="#4C6A93" font-size="30" text-anchor="middle">示例前视图</text>
+</svg>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>智尚 · 假发试戴工作台 | 发型匹配</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="flow-page">
+  <div class="shell">
+    <header class="flow-header">
+      <a class="flow-back" href="./upload.html" aria-label="返回">‹</a>
+      <div class="flow-title">
+        <strong>发型匹配</strong>
+        <span>步骤 2 / 3</span>
+      </div>
+      <button class="flow-action" type="button" id="randomBtn">随机</button>
+    </header>
+
+    <main class="workspace choose-app">
+      <section class="panel compact-panel flow-rail">
+        <div class="flow-steps">
+          <span class="flow-step done">1 上传</span>
+          <span class="flow-step active">2 发型</span>
+          <span class="flow-step">3 预览</span>
+        </div>
+        <p class="flow-hint">按发型分类与关键词筛选，确认后进入效果预览。</p>
+      </section>
+
+      <section class="panel compact-panel">
+        <div class="panel-header">
+          <h2>素材</h2>
+          <p id="uploadedCountText"></p>
+        </div>
+        <div class="thumb-row modern compact" id="uploadedThumbs"></div>
+      </section>
+
+      <section class="panel compact-panel">
+        <div class="filter-row">
+          <input id="searchInput" class="search-input" type="search" placeholder="搜索发型关键词">
+          <select id="sortSelect" class="select-input">
+            <option value="heat">热度</option>
+            <option value="price">价格</option>
+            <option value="name">名称</option>
+          </select>
+        </div>
+        <label class="switch-row">
+          <input id="favoriteOnlyInput" type="checkbox">
+          仅看收藏
+        </label>
+        <div class="chips compact" id="categoryChips"></div>
+        <div class="grid-toolbar">
+          <p id="filteredCountText"></p>
+        </div>
+        <div class="hair-grid pro compact" id="hairGrid"></div>
+        <p class="error" id="chooseError"></p>
+      </section>
+
+      <section class="panel compact-panel">
+        <details class="quality-fold" open>
+          <summary>
+            <span>已选发型</span>
+            <strong>详情</strong>
+          </summary>
+          <div id="selectedSummary" class="selected-summary empty">暂未选择发型</div>
+          <p id="recommendationText" class="side-note">上传前视图后，系统会优先推荐高热度且适配面型的发型。</p>
+        </details>
+      </section>
+
+      <section class="panel compact-panel">
+        <details class="quality-fold">
+          <summary>
+            <span>收藏清单</span>
+            <strong>展开</strong>
+          </summary>
+          <div id="favoritesList" class="favorites-list empty">暂无收藏</div>
+        </details>
+      </section>
+
+    </main>
+
+    <footer class="flow-footer">
+      <button class="btn subtle" id="toUploadBtnFooter" type="button">上一步</button>
+      <button class="btn primary" id="toResultBtnFooter" type="button">下一步</button>
+    </footer>
+  </div>
+
+  <script type="module" src="./js/choose.js"></script>
+</body>
+</html>
